@@ -1,0 +1,9 @@
+{
+  "spots": [
+    { "id": "venna_lake", "name": "Venna Lake", "lat": 17.9167, "lng": 73.6667 },
+    { "id": "arthurs_seat", "name": "Arthur's Seat", "lat": 17.9167, "lng": 73.6667 },
+    { "id": "wilson_point", "name": "Wilson Point", "lat": 17.9167, "lng": 73.6667 },
+    { "id": "mapro_garden", "name": "Mapro Garden", "lat": 17.9167, "lng": 73.6667 },
+    { "id": "elephants_head", "name": "Elephant's Head Point", "lat": 17.9167, "lng": 73.6667 }
+  ]
+}

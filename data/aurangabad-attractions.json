@@ -1,0 +1,9 @@
+{
+  "spots": [
+    { "id": "bibi_ka_maqbara", "name": "Bibi Ka Maqbara", "lat": 19.8762, "lng": 75.3433 },
+    { "id": "daulatabad_fort", "name": "Daulatabad Fort", "lat": 19.9439, "lng": 75.2067 },
+    { "id": "panchakki", "name": "Panchakki", "lat": 19.8762, "lng": 75.3433 },
+    { "id": "aurangabad_caves", "name": "Aurangabad Caves", "lat": 19.8762, "lng": 75.3433 },
+    { "id": "grishneshwar", "name": "Grishneshwar Temple", "lat": 19.8762, "lng": 75.3433 }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "spots": [
+    { "id": "sai_samadhi", "name": "Sai Baba Samadhi Mandir", "lat": 19.7667, "lng": 74.4833 },
+    { "id": "dwarkamai", "name": "Dwarkamai", "lat": 19.7667, "lng": 74.4833 },
+    { "id": "chavadi", "name": "Chavadi", "lat": 19.7667, "lng": 74.4833 },
+    { "id": "sai_museum", "name": "Sai Heritage Museum", "lat": 19.7667, "lng": 74.4833 }
+  ]
+}

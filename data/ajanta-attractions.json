@@ -1,0 +1,7 @@
+{
+  "spots": [
+    { "id": "ajanta_caves", "name": "Ajanta Caves (main complex)", "lat": 20.5519, "lng": 75.7033 },
+    { "id": "ajanta_frescoes", "name": "Ajanta Frescoes & Murals", "lat": 20.5519, "lng": 75.7033 },
+    { "id": "ajanta_architecture", "name": "Rock-cut Architecture (Ajanta)", "lat": 20.5519, "lng": 75.7033 }
+  ]
+}

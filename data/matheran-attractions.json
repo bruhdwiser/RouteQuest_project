@@ -1,0 +1,9 @@
+{
+  "spots": [
+    { "id": "panorama_point", "name": "Panorama Point", "lat": 18.9833, "lng": 73.2667 },
+    { "id": "charlotte_lake", "name": "Charlotte Lake", "lat": 18.9833, "lng": 73.2667 },
+    { "id": "echo_point", "name": "Echo Point", "lat": 18.9833, "lng": 73.2667 },
+    { "id": "one_tree_hill", "name": "One Tree Hill", "lat": 18.9833, "lng": 73.2667 },
+    { "id": "toy_train", "name": "Toy Train Ride / Neral-Matheran Railway", "lat": 18.9833, "lng": 73.2667 }
+  ]
+}

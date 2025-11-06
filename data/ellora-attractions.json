@@ -1,0 +1,8 @@
+{
+  "spots": [
+    { "id": "kailasa_temple", "name": "Kailasa Temple (Cave 16)", "lat": 20.0269, "lng": 75.1794 },
+    { "id": "ellora_buddhist", "name": "Buddhist Caves (Ellora)", "lat": 20.0269, "lng": 75.1794 },
+    { "id": "ellora_hindu_jain", "name": "Hindu & Jain Cave Temples", "lat": 20.0269, "lng": 75.1794 },
+    { "id": "ellora_sculptures", "name": "Sculptural Reliefs", "lat": 20.0269, "lng": 75.1794 }
+  ]
+}

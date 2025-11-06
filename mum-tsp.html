@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>TSP Button Logic</title>
+</head>
+<body>
+
+<button id="optimizeRouteBtn">Optimize Mumbai Attractions Route</button>
+
+<pre id="output"></pre>
+
+<script>
+// Attraction class
+class Attraction {
+  constructor(name, latitude, longitude) {
+    this.name = name;
+    this.latitude = latitude;
+    this.longitude = longitude;
+  }
+}
+
+// TspService implementation
+class TspService {
+  optimizeRoute(attractions) {
+    if (!attractions || attractions.length === 0) return [];
+    if (attractions.length <= 2) return attractions;
+
+    let route = this.nearestNeighbor(attractions);
+    route = this.twoOpt(route);
+    return route;
+  }
+
+  nearestNeighbor(attractions) {
+    let remaining = attractions.slice();
+    let route = [];
+    let current = remaining.shift();
+    route.push(current);
+
+    while (remaining.length > 0) {
+      let nearest = null;
+      let bestDist = Infinity;
+      for (let a of remaining) {
+        let d = this.haversine(
+          current.latitude, current.longitude,
+          a.latitude, a.longitude);
+        if (d < bestDist) {
+          bestDist = d;
+          nearest = a;
+        }
+      }
+      route.push(nearest);
+      remaining = remaining.filter(a => a !== nearest);
+      current = nearest;
+    }
+    return route;
+  }
+
+  twoOpt(route) {
+    let improved = true;
+    const size = route.length;
+
+    while (improved) {
+      improved = false;
+      for (let i = 1; i < size - 1; i++) {
+        for (let k = i + 1; k < size; k++) {
+          let delta = 
+            -this.distance(route[i - 1], route[i]) -
+            (k + 1 < size ? this.distance(route[k], route[k + 1]) : 0) +
+            this.distance(route[i - 1], route[k]) +
+            (k + 1 < size ? this.distance(route[i], route[k + 1]) : 0);
+
+          if (delta < -1e-6) {
+            this.reverse(route, i, k);
+            improved = true;
+          }
+        }
+      }
+    }
+    return route;
+  }
+
+  reverse(route, i, k) {
+    while (i < k) {
+      [route[i], route[k]] = [route[k], route[i]];
+      i++;
+      k--;
+    }
+  }
+
+  distance(a, b) {
+    return this.haversine(a.latitude, a.longitude, b.latitude, b.longitude);
+  }
+
+  // Haversine formula to calculate distance in km
+  haversine(lat1, lon1, lat2, lon2) {
+    const R = 6371; // Earth's radius in km
+    const dLat = this.toRadians(lat2 - lat1);
+    const dLon = this.toRadians(lon2 - lon1);
+    const la1 = this.toRadians(lat1);
+    const la2 = this.toRadians(lat2);
+
+    const a = Math.sin(dLat / 2) * Math.sin(dLat / 2) +
+              Math.cos(la1) * Math.cos(la2) *
+              Math.sin(dLon / 2) * Math.sin(dLon / 2);
+    const c = 2 * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a));
+    return R * c;
+  }
+
+  toRadians(deg) {
+    return deg * (Math.PI / 180);
+  }
+}
+
+// Button click logic
+document.getElementById('optimizeRouteBtn').addEventListener('click', () => {
+  const attractions = [
+    new Attraction("Chhatrapati Shivaji Terminus (CST)", 18.9402, 72.8355),
+    new Attraction("Gateway of India", 18.9220, 72.8347),
+    new Attraction("Marine Drive (Netaji Subhash Chandra Bose Rd)", 18.9433, 72.8230),
+    new Attraction("Elephanta Caves", 18.9636, 72.9318),
+    new Attraction("Sanjay Gandhi National Park", 19.2167, 72.8565),
+    new Attraction("Hanging Gardens (Malabar Hill)", 18.9543, 72.8058),
+    new Attraction("Juhu Beach", 19.1040, 72.8269),
+    new Attraction("Siddhivinayak Temple", 19.0179, 72.8305),
+    new Attraction("Haji Ali Dargah", 18.9822, 72.8089),
+    new Attraction("Chhatrapati Shivaji Maharaj Vastu Sangrahalaya (CSMVS)", 18.9250, 72.8311),
+    new Attraction("Bandra-Worli Sea Link", 19.0144, 72.8170),
+    new Attraction("Colaba Causeway", 18.9126, 72.8143),
+    new Attraction("Dharavi", 19.0320, 72.8580)
+  ];
+
+  const tsp = new TspService();
+  const optimizedRoute = tsp.optimizeRoute(attractions);
+
+  let output = "Optimized Route:\n";
+  for (let a of optimizedRoute) {
+    output += a.name + "\n";
+  }
+
+  // Calculate total distance
+  let totalDistance = 0;
+  for (let i = 0; i < optimizedRoute.length - 1; i++) {
+    totalDistance += tsp.distance(optimizedRoute[i], optimizedRoute[i + 1]);
+  }
+  output += `Total Distance: ${totalDistance.toFixed(2)} km`;
+
+  document.getElementById('output').textContent = output;
+});
+</script>
+
+</body>
+</html>

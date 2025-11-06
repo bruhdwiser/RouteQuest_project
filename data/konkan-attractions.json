@@ -1,0 +1,9 @@
+{
+  "spots": [
+    { "id": "ganpatipule", "name": "Ganpatipule", "lat": 17.1447, "lng": 73.2667 },
+    { "id": "tarkarli", "name": "Tarkarli (beaches & diving)", "lat": 16.0333, "lng": 73.4833 },
+    { "id": "ratnagiri", "name": "Ratnagiri (beaches & forts)", "lat": 16.9944, "lng": 73.3000 },
+    { "id": "harihareshwar", "name": "Harihareshwar", "lat": 17.5333, "lng": 73.0833 },
+    { "id": "guhagar", "name": "Guhagar", "lat": 17.4833, "lng": 73.1833 }
+  ]
+}

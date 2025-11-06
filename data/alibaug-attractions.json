@@ -1,0 +1,9 @@
+{
+  "spots": [
+    { "id": "kolaba_fort", "name": "Kolaba Fort", "lat": 18.6414, "lng": 72.8722 },
+    { "id": "alibaug_beach", "name": "Alibaug Beach", "lat": 18.6414, "lng": 72.8722 },
+    { "id": "kihim_beach", "name": "Kihim Beach", "lat": 18.6414, "lng": 72.8722 },
+    { "id": "varsoli_beach", "name": "Varsoli Beach", "lat": 18.6414, "lng": 72.8722 },
+    { "id": "mandwa_ferry", "name": "Mandwa Ferry / Ferry Terminal", "lat": 18.6414, "lng": 72.8722 }
+  ]
+}

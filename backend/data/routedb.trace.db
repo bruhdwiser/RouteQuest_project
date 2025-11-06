@@ -1,0 +1,9 @@
+2025-11-03 02:50:10.883813+05:30 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "INSERT INTO transport_modes (name, cost_per_km, carbon_per_km) VALUES ('Car', 15.0, 0.14), ('Bus', 5.0, 0.08), ('Train', 8.0, 0.04), ('Bike', 0.0, 0.0) [*]ON DUPLICATE KEY UPDATE name=name"; SQL statement:
+INSERT INTO transport_modes (name, cost_per_km, carbon_per_km) VALUES ('Car', 15.0, 0.14), ('Bus', 5.0, 0.08), ('Train', 8.0, 0.04), ('Bike', 0.0, 0.0) ON DUPLICATE KEY UPDATE name=name [42000-232]
+2025-11-03 02:50:53.420882+05:30 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "INSERT INTO transport_modes (name, cost_per_km, carbon_per_km) VALUES ('Car', 15.0, 0.14), ('Bus', 5.0, 0.08), ('Train', 8.0, 0.04), ('Bike', 0.0, 0.0) [*]ON DUPLICATE KEY UPDATE name=name"; SQL statement:
+INSERT INTO transport_modes (name, cost_per_km, carbon_per_km) VALUES ('Car', 15.0, 0.14), ('Bus', 5.0, 0.08), ('Train', 8.0, 0.04), ('Bike', 0.0, 0.0) ON DUPLICATE KEY UPDATE name=name [42000-232]
+2025-11-03 02:51:31.530923+05:30 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "transport_modes" not found (candidates are: "TRANSPORT_MODES"); SQL statement:
+SELECT COUNT(*) FROM "transport_modes" [42103-232]

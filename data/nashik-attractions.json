@@ -1,0 +1,8 @@
+{
+  "spots": [
+    { "id": "trimbakeshwar", "name": "Trimbakeshwar Temple", "lat": 19.9333, "lng": 73.5333 },
+    { "id": "sula_vineyards", "name": "Sula Vineyards", "lat": 20.0167, "lng": 73.6833 },
+    { "id": "panchavati", "name": "Panchavati (Ramkund)", "lat": 20.0167, "lng": 73.7833 },
+    { "id": "kalaram_temple", "name": "Kalaram Temple", "lat": 20.0167, "lng": 73.7833 }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "spots": [
+    { "id": "cst", "name": "Chhatrapati Shivaji Terminus (CST)", "lat": 18.9402, "lng": 72.8355 },
+    { "id": "gateway", "name": "Gateway of India", "lat": 18.9220, "lng": 72.8347 },
+    { "id": "marine_drive", "name": "Marine Drive (Netaji Subhash Chandra Bose Rd)", "lat": 18.9433, "lng": 72.8230 },
+    { "id": "elephanta", "name": "Elephanta Caves", "lat": 18.9636, "lng": 72.9318 },
+    { "id": "sanjay_gandhi_np", "name": "Sanjay Gandhi National Park", "lat": 19.2167, "lng": 72.8565 },
+    { "id": "hanging_gardens", "name": "Hanging Gardens (Malabar Hill)", "lat": 18.9543, "lng": 72.8058 },
+    { "id": "juhu_beach", "name": "Juhu Beach", "lat": 19.1040, "lng": 72.8269 },
+    { "id": "siddhi_vinayak", "name": "Siddhivinayak Temple", "lat": 19.0179, "lng": 72.8305 },
+    { "id": "haji_ali", "name": "Haji Ali Dargah", "lat": 18.9822, "lng": 72.8089 },
+    { "id": "csmvs", "name": "Chhatrapati Shivaji Maharaj Vastu Sangrahalaya (CSMVS)", "lat": 18.9250, "lng": 72.8311 },
+    { "id": "bandra_worli_sea_link", "name": "Bandra-Worli Sea Link", "lat": 19.0144, "lng": 72.8170 },
+    { "id": "colaba_causeway", "name": "Colaba Causeway", "lat": 18.9126, "lng": 72.8143 },
+    { "id": "dharavi", "name": "Dharavi", "lat": 19.0320, "lng": 72.8580 }
+  ]
+}

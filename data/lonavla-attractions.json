@@ -1,0 +1,9 @@
+{
+  "spots": [
+    { "id": "tigers_leap", "name": "Tiger's Leap", "lat": 18.7500, "lng": 73.4000 },
+    { "id": "bhushi_dam", "name": "Bhushi Dam", "lat": 18.7500, "lng": 73.4000 },
+    { "id": "karla_caves", "name": "Karla Caves", "lat": 18.7833, "lng": 73.4833 },
+    { "id": "lohagad_fort", "name": "Lohagad Fort", "lat": 18.6833, "lng": 73.5167 },
+    { "id": "rajmachi_fort", "name": "Rajmachi Fort", "lat": 18.8333, "lng": 73.5333 }
+  ]
+}

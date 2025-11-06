@@ -1,0 +1,10 @@
+{
+  "spots": [
+    { "id": "shaniwar_wada", "name": "Shaniwar Wada", "lat": 18.5194, "lng": 73.8553 },
+    { "id": "aga_khan_palace", "name": "Aga Khan Palace", "lat": 18.5417, "lng": 73.8794 },
+    { "id": "sinhagad_fort", "name": "Sinhagad Fort", "lat": 18.3667, "lng": 73.7556 },
+    { "id": "dagdusheth_ganpati", "name": "Dagdusheth Halwai Ganpati", "lat": 18.5194, "lng": 73.8553 },
+    { "id": "raja_dinkar_kelkar", "name": "Raja Dinkar Kelkar Museum", "lat": 18.5194, "lng": 73.8553 },
+    { "id": "osho_resort", "name": "Osho International Meditation Resort", "lat": 18.5194, "lng": 73.8553 }
+  ]
+}

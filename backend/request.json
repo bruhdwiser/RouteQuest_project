@@ -1,0 +1,8 @@
+﻿{
+  "source": { "lat": 19.0760, "lng": 72.8777 },
+  "destinations": [
+    { "id": "gateway", "name": "Gateway of India", "lat": 18.9220, "lng": 72.8347, "destinationName": "mumbai" },
+    { "id": "cst", "name": "CST", "lat": 18.9402, "lng": 72.8355, "destinationName": "mumbai" }
+  ],
+  "transportMode": "Car"
+}
